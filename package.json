@@ -1,0 +1,22 @@
+{
+  "name": "redteam-academy",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev site --host 127.0.0.1 --port 4173",
+    "build": "vitepress build site",
+    "start": "vitepress preview site --host 127.0.0.1 --port 4173",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "vitepress": "^1.6.4",
+    "vue": "3.5"
+  },
+  "overrides": {
+    "vite": "^6.4.6",
+    "esbuild": "^0.25.12"
+  }
+}

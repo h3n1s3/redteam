@@ -1,0 +1,29 @@
+# Lab khởi động: Active Directory với domain controller Samba.
+# Tài khoản được cấp: hoc.vien / Welcome2026, domain RTA.LAB, DC 10.77.40.10
+name: rta-ad
+services:
+  dc:
+    build: { context: ., dockerfile: dc.Dockerfile }
+    image: rta-ad-dc
+    hostname: dc01
+    domainname: rta.lab
+    environment: { ADMIN_PASS: "Rta-Admin-7f3K-2026" }
+    mem_limit: 768m
+    networks: { ad: { ipv4_address: 10.77.40.10 } }
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /var/lib/samba/.lab-ready && ss -lnt | grep -q ':88 '"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  attacker:
+    build: { context: ., dockerfile: attacker.Dockerfile }
+    image: rta-ad-attacker
+    hostname: attacker
+    init: true
+    mem_limit: 2g
+    dns: 10.77.40.10
+    extra_hosts: ["dc01.rta.lab:10.77.40.10", "rta.lab:10.77.40.10"]
+    depends_on: { dc: { condition: service_healthy } }
+    networks: { ad: { ipv4_address: 10.77.40.5 } }
+networks:
+  ad: { internal: true, ipam: { config: [{ subnet: 10.77.40.0/24 }] } }

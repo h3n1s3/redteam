@@ -1,0 +1,32 @@
+# Lab khởi động: leo thang đặc quyền Linux. Đăng nhập: hocvien / hocvien
+# Cổng chỉ mở trên 127.0.0.1, máy khác trong mạng không truy cập được.
+name: rta-linux
+x-base: &base
+  build: .
+  image: rta-linux
+  mem_limit: 128m
+  pids_limit: 200
+  networks: [lab]
+services:
+  sudo:
+    <<: *base
+    hostname: lv1-sudo
+    environment: { LEVEL: sudo, FLAG: "RTA{sudo_find_cho_ban_shell_root}" }
+    ports: ["127.0.0.1:2201:22"]
+  suid:
+    <<: *base
+    hostname: lv2-suid
+    environment: { LEVEL: suid, FLAG: "RTA{path_hijack_qua_file_suid}" }
+    ports: ["127.0.0.1:2202:22"]
+  cap:
+    <<: *base
+    hostname: lv3-cap
+    environment: { LEVEL: cap, FLAG: "RTA{cap_setuid_nguy_hiem_nhu_suid}" }
+    ports: ["127.0.0.1:2203:22"]
+  cron:
+    <<: *base
+    hostname: lv4-cron
+    environment: { LEVEL: cron, FLAG: "RTA{cron_chay_file_ai_cung_sua_duoc}" }
+    ports: ["127.0.0.1:2204:22"]
+networks:
+  lab: {}

@@ -1,0 +1,45 @@
+# Lab khởi động: pivoting qua 3 lớp mạng.
+# Bạn đứng ở "attacker" và chỉ thấy mạng dmz. Không cổng nào mở ra máy thật.
+name: rta-pivot
+x-node: &node
+  build: { context: ., dockerfile: node.Dockerfile }
+  image: rta-pivot-node
+  mem_limit: 96m
+  pids_limit: 150
+services:
+  attacker:
+    build: { context: ., dockerfile: attacker.Dockerfile }
+    image: rta-pivot-attacker
+    hostname: attacker
+    init: true
+    mem_limit: 512m
+    networks: { dmz: { ipv4_address: 10.77.10.5 } }
+  jump:
+    <<: *node
+    hostname: jump
+    environment:
+      SSH_USER: dev
+      SSH_PASS: dev123
+      LISTEN: "127.0.0.1:8080"
+      BODY: "Trang quan tri noi bo cua jump\\nFLAG 1: RTA{local_forward_toi_loopback}"
+    networks: { dmz: { ipv4_address: 10.77.10.10 }, noibo: { ipv4_address: 10.77.20.10 } }
+  web:
+    <<: *node
+    hostname: web
+    environment:
+      SSH_USER: ops
+      SSH_PASS: ops456
+      LISTEN: "0.0.0.0:80"
+      BODY: "Wiki noi bo\\nFLAG 2: RTA{socks_mo_ca_mang_noi_bo}\\nGhi chu van hanh: ssh ops / ops456, may db o 10.77.30.30:9000"
+    networks: { noibo: { ipv4_address: 10.77.20.20 }, sau: { ipv4_address: 10.77.30.20 } }
+  db:
+    <<: *node
+    hostname: db
+    environment:
+      LISTEN: "0.0.0.0:9000"
+      BODY: "Kho du lieu\\nFLAG 3: RTA{hai_lan_pivot_toi_mang_sau}"
+    networks: { sau: { ipv4_address: 10.77.30.30 } }
+networks:
+  dmz: { internal: true, ipam: { config: [{ subnet: 10.77.10.0/24 }] } }
+  noibo: { internal: true, ipam: { config: [{ subnet: 10.77.20.0/24 }] } }
+  sau: { internal: true, ipam: { config: [{ subnet: 10.77.30.0/24 }] } }
