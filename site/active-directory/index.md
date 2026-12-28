@@ -49,3 +49,13 @@ Lab dùng Samba để chạy được nhẹ nhàng trên máy bạn, nhưng Samb
 :::
 
 Bắt đầu với [bài 1: Nền tảng AD & Kerberos](/active-directory/nen-tang).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [The Hacker Recipes — Active Directory](https://www.thehacker.recipes/ad/) — tài liệu AD tấn công toàn diện, cập nhật.
+- [HackTricks — Active Directory Methodology](https://book.hacktricks.wiki/) — quy trình đánh AD.
+- [adsecurity.org (Sean Metcalf)](https://adsecurity.org/) — AD & Kerberos chuyên sâu.
+- [ired.team — Kerberos abuse](https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse) — ghi chú kèm lệnh.
+- [GOAD — Game of Active Directory](https://github.com/Orange-Cyberdefense/GOAD) — lab AD nhiều lỗ hổng để luyện tập.

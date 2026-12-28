@@ -47,12 +47,6 @@ features:
     details: Mỗi kỹ thuật đi kèm dấu vết để lại, log phát hiện và cách khắc phục. Hiểu cả hai phía mới là red team giỏi.
 ---
 
-## Bản đồ kỹ năng
-
-Gốc của cây là **RCE / chỗ đứng đầu tiên** bạn đã có. Mỗi nhánh là một mảng kiến thức; làm hết quiz trong từng bài sẽ tự cộng tiến độ, và nhánh đủ 100% sẽ **phát sáng**. Bấm vào một nhánh để vào học ngay.
-
-<SkillTree />
-
 <div class="muc-tieu">
 
 **Trang này dành cho ai?** Người muốn học red team nội bộ một cách bài bản: không chỉ chép lệnh, mà hiểu *vì sao* kỹ thuật hoạt động, tự tay dựng lab, rồi kiểm chứng trên môi trường thật.

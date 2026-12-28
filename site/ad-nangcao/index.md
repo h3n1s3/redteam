@@ -44,3 +44,13 @@ AD cơ bản xoay quanh *mật khẩu và quyền*. Chương nâng cao xoay quan
 - **[BloodHound](https://github.com/SpecterOps/BloodHound)** — nhìn ra đường đi qua delegation, ACL, và các cạnh ADCS/trust.
 
 Bắt đầu với [bài 1: ADCS — nền tảng](/ad-nangcao/adcs-nen-tang).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [Certified Pre-Owned (SpecterOps)](https://posts.specterops.io/certified-pre-owned-d95910965cd2) — whitepaper gốc về ADCS (ESC1–ESC8).
+- [The Hacker Recipes — AD CS](https://www.thehacker.recipes/ad/movement/adcs/) — khai thác ADCS theo từng ESC.
+- [Certipy](https://github.com/ly4k/Certipy) — công cụ liệt kê & khai thác ADCS.
+- [The Hacker Recipes — Kerberos delegations](https://www.thehacker.recipes/ad/movement/kerberos/delegations/) — unconstrained/constrained/RBCD.
+- [dirkjanm.io](https://dirkjanm.io/) — NTLM relay, coercion, trust, Azure AD chuyên sâu.

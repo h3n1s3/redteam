@@ -45,3 +45,13 @@ Thứ tự học:
 [Lab pivoting](/lab/pivoting) dựng **3 mạng Docker tách biệt**: bạn đứng ở `attacker` và chỉ thấy DMZ. Phải đi qua `jump` để tới mạng nội bộ, rồi qua `web` để tới mạng sâu nơi có `db`. Mỗi tầng giấu một flag. Bạn sẽ dùng lần lượt SSH `-L`, SOCKS động, double pivot và chisel để lấy đủ ba flag.
 
 Bắt đầu với [bài 1: Mô hình mạng nhiều lớp](/pivoting/mo-hinh).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [Ligolo-ng](https://github.com/nicocha30/ligolo-ng) — tunneling hiện đại qua interface TUN (repo + wiki).
+- [Chisel](https://github.com/jpillora/chisel) — tunnel TCP/UDP nhanh qua HTTP.
+- [HackTricks — Tunneling and Port Forwarding](https://book.hacktricks.wiki/) — tổng hợp kỹ thuật tunnel.
+- [The Hacker Recipes — Pivoting](https://www.thehacker.recipes/) — khái niệm pivot & công cụ.
+- [0xdf — ví dụ pivot thực tế](https://0xdf.gitlab.io/) — xem pivot áp dụng trong write-up.

@@ -41,3 +41,13 @@ Trong [cây kỹ năng](/), các nhánh khác là "sau khi đã có shell". **Tr
 Giống [né tránh EDR](/evasion/), đây là lĩnh vực mèo-vờn-chuột và nhạy cảm. Trang tập trung *nguyên lý + phòng thủ*; thực hành thật chỉ nên làm trong lab/engagement được ủy quyền với công cụ hợp pháp (GoPhish cho mô phỏng phishing nội bộ có phép, v.v.).
 
 Bắt đầu với [bài 1: Phishing](/initial-access/phishing).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [The Hacker Recipes — Phishing](https://www.thehacker.recipes/social-engineering/phishing) — social engineering & phishing bài bản.
+- [HackTricks — Phishing Methodology](https://book.hacktricks.wiki/) — quy trình phishing đầu-cuối.
+- [Outflank Blog](https://www.outflank.nl/blog/) — HTML smuggling, maldoc, kỹ thuật initial access tiên tiến.
+- [MITRE ATT&CK — Initial Access (TA0001)](https://attack.mitre.org/tactics/TA0001/) — bản đồ kỹ thuật + cách phát hiện.
+- [Red Canary Threat Detection Report](https://redcanary.com/threat-detection-report/) — kỹ thuật phổ biến nhất ngoài thực tế.

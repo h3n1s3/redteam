@@ -40,3 +40,13 @@ Giống [AD nâng cao](/ad-nangcao/), chủ đề này cần **Windows thật + 
 Chương này giả định bạn đã quen [truy cập ban đầu & thực thi trên Windows](/active-directory/) và thoải mái với PowerShell. Nếu các khái niệm tiến trình/DLL/API còn mơ hồ, hãy củng cố trước.
 
 Bắt đầu với [bài 1: AMSI](/evasion/amsi).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [MITRE ATT&CK — Defense Evasion (TA0005)](https://attack.mitre.org/tactics/TA0005/) — bản đồ kỹ thuật né tránh.
+- [HackTricks — AV/AMSI Bypass](https://book.hacktricks.wiki/) — kỹ thuật vượt AMSI/AV.
+- [ired.team — Defense Evasion](https://www.ired.team/offensive-security/defense-evasion) — ghi chú kèm code.
+- [LOLBAS](https://lolbas-project.github.io/) — living off the land trên Windows.
+- [Unprotect Project](https://unprotect.it/) — cơ sở dữ liệu kỹ thuật né tránh & cách phát hiện.

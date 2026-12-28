@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme'
 import './custom.css'
 import SkillTree from './SkillTree.vue'
+import Layout from './Layout.vue'
 
 // Chuẩn hóa đường dẫn: bỏ base (vd /redteam/), đuôi .html và "/" cuối.
 // Nhờ bỏ base nên key tiến độ luôn dạng /linux-privesc/... dù deploy ở đâu.
@@ -51,6 +52,7 @@ function maybeComplete() {
 
 export default {
   extends: DefaultTheme,
+  Layout,
   enhanceApp({ app }) {
     app.component('SkillTree', SkillTree)
 

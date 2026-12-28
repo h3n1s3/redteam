@@ -35,3 +35,13 @@ Càng lên cao (domain) persistence càng mạnh và càng khó gỡ.
 - Không bao giờ để lại cửa sau sau khi engagement kết thúc.
 
 Bắt đầu với [bài 1: Persistence trên Linux](/persistence/linux).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [MITRE ATT&CK — Persistence (TA0003)](https://attack.mitre.org/tactics/TA0003/) — bản đồ kỹ thuật duy trì truy cập.
+- [The Hacker Recipes — AD persistence](https://www.thehacker.recipes/ad/persistence/) — persistence cấp domain.
+- [adsecurity.org](https://adsecurity.org/) — Golden/Silver Ticket, DCSync, AdminSDHolder.
+- [ired.team — Persistence](https://www.ired.team/) — ghi chú kỹ thuật kèm lệnh.
+- [HackTricks — Persistence](https://book.hacktricks.wiki/) — tổng hợp kỹ thuật & cách phát hiện.

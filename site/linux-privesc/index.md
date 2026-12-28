@@ -54,3 +54,13 @@ Bạn sẽ gặp lại vòng lặp này ở [bài Liệt kê](/linux-privesc/lie
 Chủ đề này có [lab 4 container](/lab/linux), mỗi container cố ý cài đúng một lỗi: `sudo`, `suid`, `cap`, `cron`. Bạn đăng nhập bằng `hocvien / hocvien` và tự tìm đường lên root. Mỗi bài học bên dưới chỉ rõ container tương ứng và flag cần lấy.
 
 Bắt đầu với [bài 1: Liệt kê hệ thống](/linux-privesc/liet-ke).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [GTFOBins](https://gtfobins.github.io/) — tra cứu binary Unix có thể lạm dụng để leo quyền.
+- [HackTricks — Linux Privilege Escalation](https://book.hacktricks.wiki/) — checklist leo quyền Linux chi tiết.
+- [PEASS-ng (linPEAS)](https://github.com/peass-ng/PEASS-ng) — script tự động liệt kê điểm yếu.
+- [g0tmi1k — Basic Linux Privilege Escalation](https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/) — bài kinh điển, vẫn còn giá trị.
+- [0xdf — write-up máy Linux (HTB)](https://0xdf.gitlab.io/) — xem leo quyền áp dụng thực tế.

@@ -37,3 +37,13 @@ Pentest truyền thống xoay quanh *máy* và *mạng*. Cloud xoay quanh **danh
 - **Liên thông từ on-prem**: Azure AD Connect nối AD nội bộ với Entra ID — một cầu hai chiều (xem [bài Azure](/cloud/azure)).
 
 Bắt đầu với [bài 1: Nền tảng cloud](/cloud/nen-tang).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [HackTricks Cloud](https://cloud.hacktricks.wiki/) — AWS, Azure, GCP tấn công & cấu hình sai.
+- [MITRE ATT&CK — Cloud Matrix](https://attack.mitre.org/matrices/enterprise/cloud/) — kỹ thuật theo nền tảng cloud.
+- [Rhino Security Labs](https://rhinosecuritylabs.com/) — pentest AWS & công cụ Pacu.
+- [dirkjanm.io](https://dirkjanm.io/) — tấn công Entra ID / Azure AD.
+- [Microsoft Learn — bảo mật Entra ID](https://learn.microsoft.com/entra/identity/) — góc phòng thủ để đối chiếu.

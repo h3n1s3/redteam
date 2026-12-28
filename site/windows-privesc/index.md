@@ -40,3 +40,13 @@ Chương này cần một máy Windows. Dựng một VM Windows 10/11 (hoặc Se
 :::
 
 Bắt đầu với [bài 1: Liệt kê hệ thống](/windows-privesc/liet-ke).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [HackTricks — Windows Local Privilege Escalation](https://book.hacktricks.wiki/) — checklist leo quyền Windows.
+- [LOLBAS](https://lolbas-project.github.io/) — binary/script Windows ký hợp lệ bị lạm dụng.
+- [PEASS-ng (winPEAS)](https://github.com/peass-ng/PEASS-ng) — tự động liệt kê điểm yếu trên Windows.
+- [FuzzySecurity — Windows Privilege Escalation](https://www.fuzzysecurity.com/tutorials/16.html) — hướng dẫn chi tiết từng kỹ thuật.
+- [ired.team — Privilege Escalation](https://www.ired.team/) — ghi chú kỹ thuật kèm lệnh.

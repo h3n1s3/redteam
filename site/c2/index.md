@@ -36,3 +36,13 @@ C2 là **cross-cutting**: nó đi cùng bạn qua mọi giai đoạn (giống [n
 :::
 
 Bắt đầu với [bài 1: Kiến trúc C2](/c2/kien-truc).
+
+## Đọc thêm
+
+Phần trên viết gọn để bạn nắm bản chất; muốn đào sâu từng kỹ thuật, đọc thêm các nguồn uy tín:
+
+- [MITRE ATT&CK — Command and Control (TA0011)](https://attack.mitre.org/tactics/TA0011/) — kỹ thuật kênh C2 & cách phát hiện.
+- [The C2 Matrix](https://www.thec2matrix.com/) — so sánh các framework C2.
+- [Sliver (BishopFox)](https://github.com/BishopFox/sliver) — C2 mã nguồn mở phổ biến.
+- [Mythic](https://github.com/its-a-feature/Mythic) — C2 modular, nhiều agent.
+- [ired.team — C2 & evasion](https://www.ired.team/) — ghi chú triển khai thực tế.
